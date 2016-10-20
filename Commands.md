@@ -1,4 +1,4 @@
-#"/color <option>" <br>
+<h1>/color <option><h1><br>
 opens a menu allowing you to customize your chat.<br>
 Using /color <option> allows your to set, disable/enable options without opening the menu.
 <details> 
