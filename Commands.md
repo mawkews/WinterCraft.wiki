@@ -1,5 +1,5 @@
-#/color <option><br>
-/color opens a menu allowing you to customize your chat.<br>
+#/color #<option> <br>
+opens a menu allowing you to customize your chat.<br>
 Using /color <option> allows your to set, disable/enable options without opening the menu.
 <details> 
 <summary>You can use any of the color codes or color names listed here</summary>
