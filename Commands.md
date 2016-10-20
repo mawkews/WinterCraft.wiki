@@ -25,3 +25,13 @@ Using /color <option> allows your to set, disable/enable options without opening
 &n, underline <br>
 &o, italic <br>
 </details>
+#/sound
+Opens a menu allowing you to configure the sounds you hear when a player sends a message and logs on/off.
+In this menu you will be able to disable/enable certain sounds
+Choose what sound you hear, and set volume/pitch.
+#/srfw \<player\> \<amount\> \<radius\>
+This command is mainly used when someone votes.
+/srfw shoots 1 random firework for all online players.
+/srfw \<player\> shoots 1 random firework for 1 online player.
+Adding \<amount\> will shoot \<amount\> fireworks at the same time.
+Adding \<radius\> will shoot \<amount\> fireworks spread out in \<radius\>
