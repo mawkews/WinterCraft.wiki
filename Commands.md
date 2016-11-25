@@ -35,3 +35,21 @@ This command is mainly used when someone votes.
 /srfw \<player\> shoots 1 random firework for 1 online player.
 Adding \<amount\> will shoot \<amount\> fireworks at the same time.
 Adding \<radius\> will shoot \<amount\> fireworks spread out in \<radius\>
+#/enchants
+Opens an inventory displaying all enchantments and information about them.
+#/fakeop \<player|*\>
+Sends a fake op message to all players 
+#/fakedeeop \<player|*\>
+Sends a fake deop message to all players 
+#/freeze \<player\>
+WIP
+#/rank
+Displays rank information
+#/playtime
+Displays playtime information
+#/test
+Used for testing purposes and debugging
+#/vote
+Displays all vote links
+#/website
+Links to server website
